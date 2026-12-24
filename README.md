@@ -85,6 +85,10 @@ personal IDs, or channel names. Never commit `.env`, SSH keys, n8n's encryption
 key, or database backups (all covered by `.gitignore`). Rotate any key that was
 ever exposed.
 
+## Author
+
+Nazar Vavryk, founder and developer at [Native Solutions](https://nativesolutions.dev/en/): websites, Telegram bots, AI agents and automation for small businesses.
+
 ## License
 
 MIT — free to use, modify and distribute. **Attribution required:** you must keep the copyright notice and the `LICENSE` file (crediting the author) in all copies or substantial portions. No warranty.
